@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>ContiAnimes </title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+	<div class="contenedor-app">
+		<aside class="barra-lateral">
+			<h2>ContiAnimes</h2>
+			<nav>
+				<ul id="menu-lateral">
+					<li class="item-menu activo" data-target="vista-inicio">Inicio</li>
+					<li class="item-menu" data-target="vista-catalogo">Catálogo</li>
+					<li class="item-menu" data-target="vista-mas-vistos">Más Vistos</li>
+				</ul>
+			</nav>
+		</aside>
+
+		<main class="contenido">
+
+			<section id="vista-inicio" class="vista activo">
+				<div class="banner-hero">
+					<h1>Bienvenido a ContiAnimes</h1>
+					<p>Explora tu catálogo, descubre nuevas series y mantente al día con los estrenos de la temporada.
+					</p>
+					<button class="boton-primario"
+						onclick="document.querySelector('[data-target=\'vista-catalogo\']').click()">Explorar
+						ahora</button>
+				</div>
+
+				<div class="seccion-info">
+					<h3>Noticias Recientes</h3>
+					<p>La nueva temporada de Demon Slayer ya está disponible. ¡No te la pierdas!</p>
+				</div>
+			</section>
+
+			<section id="vista-catalogo" class="vista">
+				<h1>Catálogo Completo</h1>
+				<p>Navega por nuestra colección de animes.</p>
+
+				<div class="cuadricula-tarjetas">
+					<div class="tarjeta">
+						<div class="contenedor-img">
+							<div class="img-tarjeta relleno-1"></div>
+							<div class="info-sobrepuesta">
+								<p>La humanidad vive encerrada en ciudades rodeadas de enormes muros para protegerse de los Titanes.</p>
+							</div>
+						</div>
+						<h3>Shingeki no Kyojin</h3>
+					</div>
+					<div class="tarjeta">
+						<div class="contenedor-img">
+							<div class="img-tarjeta relleno-2"></div>
+							<div class="info-sobrepuesta">
+								<p>Dos hermanos buscan la piedra filosofal para restaurar sus cuerpos tras un fallido experimento.</p>
+							</div>
+						</div>
+						<h3>Fullmetal Alchemist</h3>
+					</div>
+					<div class="tarjeta">
+						<div class="contenedor-img">
+							<div class="img-tarjeta relleno-3"></div>
+							<div class="info-sobrepuesta">
+								<p>Un estudiante de secundaria se une a una organización secreta de hechiceros para combatir
+									maldiciones.</p>
+							</div>
+						</div>
+						<h3>Jujutsu Kaisen</h3>
+					</div>
+				</div>
+			</section>
+
+			<section id="vista-mas-vistos" class="vista">
+				<h1>Top Más Vistos de la Semana</h1>
+				<div class="lista-ranking">
+					<div class="item-ranking">
+						<span class="numero-ranking">1</span>
+						<div class="info-ranking">
+							<h3>Jujutsu Kaisen</h3>
+							<p>Acción, Sobrenatural</p>
+						</div>
+					</div>
+					<div class="item-ranking">
+						<span class="numero-ranking">2</span>
+						<div class="info-ranking">
+							<h3>Shingeki no Kyojin</h3>
+							<p>Acción, Drama</p>
+						</div>
+					</div>
+				</div>
+			</section>
+
+		</main>
+	</div>
+
+	<script src="script.js"></script>
+</body>
+
+</html>
