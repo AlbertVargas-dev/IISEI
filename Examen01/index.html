@@ -21,6 +21,7 @@
 					<li class="item-menu activo" data-target="vista-inicio">Inicio</li>
 					<li class="item-menu" data-target="vista-catalogo">Catálogo</li>
 					<li class="item-menu" data-target="vista-mas-vistos">Más Vistos</li>
+					<li class="item-menu" data-target="vista-contacto">Contáctanos</li>
 				</ul>
 			</nav>
 		</aside>
@@ -30,16 +31,40 @@
 			<section id="vista-inicio" class="vista activo">
 				<div class="banner-hero">
 					<h1>Bienvenido a ContiAnimes</h1>
-					<p>Explora tu catálogo, descubre nuevas series y mantente al día con los estrenos de la temporada.
-					</p>
+					<p>Explora tu catálogo, descubre nuevas series y mantente al día con los estrenos de la temporada.</p>
 					<button class="boton-primario"
-						onclick="document.querySelector('[data-target=\'vista-catalogo\']').click()">Explorar
-						ahora</button>
+						onclick="document.querySelector('[data-target=\'vista-catalogo\']').click()">Explorar ahora</button>
 				</div>
 
-				<div class="seccion-info">
-					<h3>Noticias Recientes</h3>
-					<p>La nueva temporada de Demon Slayer ya está disponible. ¡No te la pierdas!</p>
+				<div class="contenedor-secciones">
+					<div class="seccion-info">
+						<h3>Noticias Recientes</h3>
+						<ul class="lista-noticias">
+							<li class="item-noticia">
+								<strong>NUEVO:</strong> Tráiler de Jujutsu Kaisen T2 revelado.
+							</li>
+							<li class="item-noticia">
+								<strong>ACTUALIZACIÓN:</strong> El manga de One Piece entra en pausa.
+							</li>
+							<li class="item-noticia">
+								<strong>EVENTO:</strong> Fechas confirmadas para la Anime Expo 2026.
+							</li>
+						</ul>
+					</div>
+
+					<div class="seccion-info">
+						<h3>Recomendación del Día</h3>
+						<div class="tarjeta tarjeta-recomendacion"
+							onclick="document.querySelector('[data-target=\'vista-catalogo\']').click()">
+							<div class="recomendacion-contenido">
+								<img src="assets/images/demonslayer.webp" alt="Demon Slayer" class="recomendacion-img">
+								<div>
+									<h4 class="recomendacion-titulo">Demon Slayer</h4>
+									<p class="recomendacion-desc">La nueva temporada ya está disponible. ¡No te la pierdas!</p>
+								</div>
+							</div>
+						</div>
+					</div>
 				</div>
 			</section>
 
@@ -50,31 +75,176 @@
 				<div class="cuadricula-tarjetas">
 					<div class="tarjeta">
 						<div class="contenedor-img">
-							<div class="img-tarjeta relleno-1"></div>
+							<img src="assets/images/snk.webp" alt="Attack on Titan" class="img-tarjeta">
 							<div class="info-sobrepuesta">
 								<p>La humanidad vive encerrada en ciudades rodeadas de enormes muros para protegerse de los Titanes.</p>
 							</div>
 						</div>
 						<h3>Shingeki no Kyojin</h3>
 					</div>
+
 					<div class="tarjeta">
 						<div class="contenedor-img">
-							<div class="img-tarjeta relleno-2"></div>
+							<img src="assets/images/fma.webp" alt="Fullmetal Alchemist" class="img-tarjeta">
 							<div class="info-sobrepuesta">
 								<p>Dos hermanos buscan la piedra filosofal para restaurar sus cuerpos tras un fallido experimento.</p>
 							</div>
 						</div>
 						<h3>Fullmetal Alchemist</h3>
 					</div>
+
 					<div class="tarjeta">
 						<div class="contenedor-img">
-							<div class="img-tarjeta relleno-3"></div>
+							<img src="assets/images/jjk.webp" alt="Jujutsu Kaisen" class="img-tarjeta">
 							<div class="info-sobrepuesta">
 								<p>Un estudiante de secundaria se une a una organización secreta de hechiceros para combatir
 									maldiciones.</p>
 							</div>
 						</div>
 						<h3>Jujutsu Kaisen</h3>
+					</div>
+
+					<div class="tarjeta">
+						<div class="contenedor-img">
+							<img src="assets/images/one piece.webp" alt="One Piece" class="img-tarjeta">
+							<div class="info-sobrepuesta">
+								<p>Un joven pirata y su carismática tripulación buscan el tesoro legendario para convertirse en el Rey
+									de los Piratas.</p>
+							</div>
+						</div>
+						<h3>One Piece</h3>
+					</div>
+
+					<div class="tarjeta">
+						<div class="contenedor-img">
+							<img src="assets/images/ns.webp" alt="Naruto" class="img-tarjeta">
+							<div class="info-sobrepuesta">
+								<p>Un ninja adolescente con un espíritu indomable busca el reconocimiento de su aldea y el sueño de ser
+									Hokage.</p>
+							</div>
+						</div>
+						<h3>Naruto</h3>
+					</div>
+
+					<div class="tarjeta">
+						<div class="contenedor-img">
+							<img src="assets/images/dn.webp" alt="Death Note" class="img-tarjeta">
+							<div class="info-sobrepuesta">
+								<p>Un estudiante brillante encuentra un cuaderno capaz de matar a cualquiera cuyo nombre sea escrito en
+									sus páginas.</p>
+							</div>
+						</div>
+						<h3>Death Note</h3>
+					</div>
+
+					<div class="tarjeta">
+						<div class="contenedor-img">
+							<img src="assets/images/demonslayer.webp" alt="Demon Slayer" class="img-tarjeta">
+							<div class="info-sobrepuesta">
+								<p>Tanjiro Kamado lucha contra demonios para encontrar una cura que devuelva la humanidad a su hermana
+									Nezuko.</p>
+							</div>
+						</div>
+						<h3>Demon Slayer</h3>
+					</div>
+
+					<div class="tarjeta">
+						<div class="contenedor-img">
+							<img src="assets/images/hxh.webp" alt="Hunter x Hunter" class="img-tarjeta">
+							<div class="info-sobrepuesta">
+								<p>Gon Freecss se embarca en una peligrosa travesía para convertirse en Cazador y encontrar a su padre
+									desaparecido.</p>
+							</div>
+						</div>
+						<h3>Hunter x Hunter</h3>
+					</div>
+
+					<div class="tarjeta">
+						<div class="contenedor-img">
+							<img src="assets/images/myhero.webp" alt="My Hero Academia" class="img-tarjeta">
+							<div class="info-sobrepuesta">
+								<p>En un mundo donde casi todos tienen superpoderes, un chico sin dones hereda el poder del héroe número
+									uno.</p>
+							</div>
+						</div>
+						<h3>My Hero Academia</h3>
+					</div>
+
+					<div class="tarjeta">
+						<div class="contenedor-img">
+							<img src="assets/images/steinsgate.webp" alt="Steins;Gate" class="img-tarjeta">
+							<div class="info-sobrepuesta">
+								<p>Un grupo de científicos aficionados descubre por accidente una forma de enviar mensajes de texto al
+									pasado.</p>
+							</div>
+						</div>
+						<h3>Steins;Gate</h3>
+					</div>
+
+					<div class="tarjeta">
+						<div class="contenedor-img">
+							<img src="assets/images/cowboybebop.webp" alt="Cowboy Bebop" class="img-tarjeta">
+							<div class="info-sobrepuesta">
+								<p>Un grupo de cazarrecompensas espaciales viaja por la galaxia enfrentando los fantasmas de su pasado
+									melancólico.</p>
+							</div>
+						</div>
+						<h3>Cowboy Bebop</h3>
+					</div>
+
+					<div class="tarjeta">
+						<div class="contenedor-img">
+							<img src="assets/images/spyfmly.webp" alt="Spy x Family" class="img-tarjeta">
+							<div class="info-sobrepuesta">
+								<p>Un espía, una asesina y una telépata forman una familia falsa para mantener la paz entre dos naciones
+									rivales.</p>
+							</div>
+						</div>
+						<h3>Spy x Family</h3>
+					</div>
+
+					<div class="tarjeta">
+						<div class="contenedor-img">
+							<img src="assets/images/chainsaw.webp" alt="Chainsaw Man" class="img-tarjeta">
+							<div class="info-sobrepuesta">
+								<p>Un joven fusionado con su perro demonio motosierra se convierte en un cazador de demonios para
+									sobrevivir.</p>
+							</div>
+						</div>
+						<h3>Chainsaw Man</h3>
+					</div>
+
+					<div class="tarjeta">
+						<div class="contenedor-img">
+							<img src="assets/images/db.webp" alt="Dragon Ball Z" class="img-tarjeta">
+							<div class="info-sobrepuesta">
+								<p>Un guerrero saiyajin protege la Tierra de poderosos villanos mientras busca las legendarias Esferas
+									del Dragón.</p>
+							</div>
+						</div>
+						<h3>Dragon Ball Z</h3>
+					</div>
+
+					<div class="tarjeta">
+						<div class="contenedor-img">
+							<img src="assets/images/tg.webp" alt="Tokyo Ghoul" class="img-tarjeta">
+							<div class="info-sobrepuesta">
+								<p>Un estudiante universitario se convierte en mitad ghoul tras sobrevivir a un encuentro con uno de
+									estos seres.</p>
+							</div>
+						</div>
+						<h3>Tokyo Ghoul</h3>
+					</div>
+
+					<div class="tarjeta">
+						<div class="contenedor-img">
+							<img src="assets/images/bleach.webp" alt="Bleach" class="img-tarjeta">
+							<div class="info-sobrepuesta">
+								<p>Un joven con la capacidad de ver fantasmas obtiene los poderes de un Segador de Almas para proteger a
+									los humanos.</p>
+							</div>
+						</div>
+						<h3>Bleach</h3>
 					</div>
 				</div>
 			</section>
@@ -84,18 +254,63 @@
 				<div class="lista-ranking">
 					<div class="item-ranking">
 						<span class="numero-ranking">1</span>
+						<img src="assets/images/jjk.webp" alt="Jujutsu Kaisen" class="img-ranking">
 						<div class="info-ranking">
 							<h3>Jujutsu Kaisen</h3>
-							<p>Acción, Sobrenatural</p>
+							<p>Acción, Sobrenatural, Shonen</p>
 						</div>
+						<div class="views-tag">1.2M vistas</div>
 					</div>
 					<div class="item-ranking">
 						<span class="numero-ranking">2</span>
+						<img src="assets/images/snk.webp" alt="Shingeki no Kyojin" class="img-ranking">
 						<div class="info-ranking">
 							<h3>Shingeki no Kyojin</h3>
-							<p>Acción, Drama</p>
+							<p>Acción, Drama, Misterio</p>
 						</div>
+						<div class="views-tag">950K vistas</div>
 					</div>
+					<div class="item-ranking">
+						<span class="numero-ranking">3</span>
+						<img src="assets/images/one piece.webp" alt="One Piece" class="img-ranking">
+						<div class="info-ranking">
+							<h3>One Piece</h3>
+							<p>Aventura, Fantasía, Acción</p>
+						</div>
+						<div class="views-tag">880K vistas</div>
+					</div>
+					<div class="item-ranking">
+						<span class="numero-ranking">4</span>
+						<img src="assets/images/dn.webp" alt="Death Note" class="img-ranking">
+						<div class="info-ranking">
+							<h3>Death Note</h3>
+							<p>Misterio, Psicológico, Thriller</p>
+						</div>
+						<div class="views-tag">720K vistas</div>
+					</div>
+				</div>
+			</section>
+
+			<section id="vista-contacto" class="vista">
+				<h1>Ponte en Contacto</h1>
+				<p>¿Tienes alguna duda, sugerencia o petición para el catálogo? ¡Escríbenos!</p>
+				<div class="contenedor-formulario">
+					<form id="formulario-contacto" class="formulario">
+						<div class="grupo-input">
+							<label for="nombre">Nombre</label>
+							<input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+						</div>
+						<div class="grupo-input">
+							<label for="email">Correo Electrónico</label>
+							<input type="email" id="email" name="email" placeholder="correo@email.com" required>
+						</div>
+						<div class="grupo-input">
+							<label for="mensaje">Mensaje</label>
+							<textarea id="mensaje" name="mensaje" rows="5" placeholder="¿En qué te podemos ayudar?"
+								required></textarea>
+						</div>
+						<button type="submit" class="boton-primario boton-formulario">Enviar Mensaje</button>
+					</form>
 				</div>
 			</section>
 

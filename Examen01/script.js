@@ -27,4 +27,14 @@ document.addEventListener('DOMContentLoaded', () => {
 			cambiarVista(idDestino);
 		});
 	});
+
+	const formularioContacto = document.getElementById('formulario-contacto');
+	if (formularioContacto) {
+		formularioContacto.addEventListener('submit', function (e) {
+			e.preventDefault();
+			const nombre = document.getElementById('nombre').value;
+			alert(`¡Gracias por tu mensaje, ${nombre}! Nos pondremos en contacto contigo pronto.`);
+			this.reset();
+		});
+	}
 });
